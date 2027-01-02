@@ -1,9 +1,0 @@
-{
-  "name": "ETERNITY — Habit, Goal & Schedule OS",
-  "short_name": "ETERNITY",
-  "start_url": "/",
-  "display": "standalone",
-  "background_color": "#000000",
-  "theme_color": "#000000",
-  "description": "Minimalist multi-year habit tracker, goal planner, and daily schedule."
-}
